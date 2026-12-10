@@ -1,0 +1,29 @@
+
+name: GitHub Actions Success
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  success:
+    name: Successful Workflow
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Display Success Message
+        run: |
+          echo "================================"
+          echo "   GITHUB ACTIONS SUCCESSFUL!"
+          echo "   Repository workflow executed."
+          echo "================================"
