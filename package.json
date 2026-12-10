@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "node --watch server.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config jestconfig.js",
+    "test:integration": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config jestconfig.js --testPathPattern=integration"
   },
   "keywords": [],
   "author": "",
@@ -19,5 +21,8 @@
     "express": "^5.3.0",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.13.1"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
   }
 }
